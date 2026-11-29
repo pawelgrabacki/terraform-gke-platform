@@ -1,0 +1,33 @@
+# Terraform working dirs and state
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Plans and variable files that may hold secrets
+*.tfplan
+*.tfvars
+*.tfvars.json
+!example.tfvars
+
+# Local overrides
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI config
+.terraformrc
+terraform.rc
+
+# GCP credentials
+*.json.key
+credentials*.json
+service-account*.json
+
+# Editors and OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
