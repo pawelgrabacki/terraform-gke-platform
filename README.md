@@ -1,7 +1,7 @@
 ## terraform-gke-platform
 
 
-Rough Project structure 
+Rough Project structure for now
 ```
 terraform-gke-platform/
 ├── .github/
